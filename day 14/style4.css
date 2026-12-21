@@ -1,0 +1,112 @@
+.card{
+    width: 300px;
+    height: 200px;
+    background-color: black;
+    position: relative;
+}
+.badge{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: aquamarine;
+    color: white;
+    box-shadow: 0 0 15px aquamarine;
+}
+h1{
+    color: white;
+    text-shadow: 0 0 30px aqua;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.top a{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    background-color: black;
+}
+.top a:hover{
+    transform: scale(1.1);
+    color: aquamarine;
+    background-color: white;
+}
+.top a{
+    transition: 0.3s;
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    background-color: black;
+    padding: 20px;
+    z-index: 100;
+    
+}
+.navbar a {
+    margin: 20px;
+    transition: 0.3s;
+    color: white;
+   
+}
+.navbar a:hover {
+    color: aquamarine;
+    transform: scale(1.1);
+}
+.container{
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-rows: repeat(2, 120px);
+    gap: 20px;
+}
+.box{
+    height: 150px;
+    width: 100px;
+    display: block;
+}
+.caka{
+    position: relative;
+    height: 1200px;
+    width: 1000px;
+    background-color: bisque;
+}
+.box:nth-child(1){
+    color: aqua;
+    background-color: black;
+    position: absolute;
+    z-index: 2;
+}
+.box:nth-child(2){
+    color: pink;
+    background-color: red;
+    position: absolute;
+    z-index: 1;
+}
+.box:nth-child(3){
+    color: green;
+    background-color: aquamarine;
+}
+.box:nth-child(4){
+    color: wheat;
+    background-color: maroon;
+}
+.box:nth-child(5){
+    color: purple;
+    background-color: mediumseagreen;
+}
+.box:nth-child(6){
+    color: white;
+    background-color: yellow;
+}
+.box:nth-child(7){
+    color: orange;
+    background-color: black;
+}
+.box:nth-child(8){
+    color: blue;
+    background-color: indigo;
+}

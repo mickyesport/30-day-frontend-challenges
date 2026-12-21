@@ -1,0 +1,24 @@
+*{
+    box-sizing: border-box;
+}
+.card{
+    width: 320px;
+    padding: 24px;
+    margin: 40px auto;
+    border: 1px solid #c5d0e3;
+    border-radius: 12px;
+    background-color: aliceblue;
+}
+.card img{
+    max-width: 100%;
+    display: block;
+    border-radius: 30%;
+}
+.card a{
+    display: inline-block;
+    padding: 20px 40px;
+    background-color: lightblue;
+}
+.hidden-text{
+    display: none;
+}
