@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: aquamarine;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.links ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+a{
+    color: aquamarine;
+}
+header{
+    background-color: blanchedalmond;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    color: aqua;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.services{
+    height: 200px;
+    border-radius: 10px;
+    position: relative;
+    flex: 1 1 100px;
+}
+.services:nth-child(1){
+    color: aquamarine;
+    background-color: black;
+}
+.services:nth-child(2){
+    color: magenta;
+    background-color: cyan;
+}
+.services:nth-child(3){
+    color: white;
+    background-color: pink;
+}
