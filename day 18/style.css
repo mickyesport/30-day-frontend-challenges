@@ -1,0 +1,120 @@
+:root{
+    --primary: #1758b7;
+    --accent: #ffd52e;
+    --text: #1a1a1a;
+    --bg: #f5f5f5;
+    --font-main: Arial, sans-serif;
+}
+body{
+    border: 0;
+    background-color: var(--bg);
+    font-style: var(--font-main);
+}
+.card{
+    width: 300px;
+    height: 200px;
+    background-color: var(--text);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin: 20px auto;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.badge{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: aquamarine;
+    color: white;
+    box-shadow: 0 0 15px aquamarine;
+}
+h1{
+    color: white;
+    text-shadow: 0 0 30px aqua;
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    background-color: var(--text);
+    padding: 20px;
+    z-index: 100;
+    right: 10px;   
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-rows: repeat(2, 120px);
+    gap: 20px;
+}
+.box{
+    height: 150px;
+    width: 100px;
+    display: block;
+}
+.caka{
+    position: relative;
+    height: 1200px;
+    width: 1000px;
+    background-color: bisque;
+    margin: 20px 0;
+}
+.box:nth-child(1){
+    color: aqua;
+    background-color: var(--text);
+    position: absolute;
+    z-index: 2;
+}
+.box:nth-child(2){
+    color: pink;
+    background-color: red;
+    position: absolute;
+    z-index: 1;
+}
+.box:nth-child(3){
+    color: green;
+    background-color: aquamarine;
+}
+.box:nth-child(4){
+    color: wheat;
+    background-color: maroon;
+}
+.box:nth-child(5){
+    color: purple;
+    background-color: mediumseagreen;
+}
+.box:nth-child(6){
+    color: white;
+    background-color: yellow;
+}
+.box:nth-child(7){
+    color: var(--accent);
+    background-color: var(--text);
+}
+.box:nth-child(8){
+    color: var(--primary);
+    background-color: indigo;
+}
+.my-button{
+    color: white;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--primary);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.my-button:hover{
+    background-color: darkblue;
+    transform: translateY(-4px);
+}
+.my-button:focus-visible{
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+.my-button:active{
+    background-color: red;
+}
