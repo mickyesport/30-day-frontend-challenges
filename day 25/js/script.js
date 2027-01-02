@@ -34,16 +34,16 @@ function handleSubmit(event) {
 
     if (input.value.trim() === "") {
         message.textContent="Please enter a valid name";
-        message.classList.add("error")
-        message.classList.remove("success")
+        message.classList.add("error");
+        message.classList.remove("success");
     } else if (!(email.value.includes("@"))){
         message.textContent="Please enter a valid email";
-        message.classList.add("error")
-        message.classList.remove("success")
+        message.classList.add("error");
+        message.classList.remove("success");
     } else {
-        message.textContent="Sign-up Successfully"
+        message.textContent="Sign-up Successfully";
         form.reset()
-        message.classList.add("success")
-        message.classList.remove("error")
+        message.classList.add("success");
+        message.classList.remove("error");
     }
 }
